@@ -1,1 +1,1 @@
-![http://stoqs.googlecode.com/hg/doc/papers/IntegrationOfX3DGeospatial/STOQS_Architecture_withX3DOM.png](http://stoqs.googlecode.com/hg/doc/papers/IntegrationOfX3DGeospatial/STOQS_Architecture_withX3DOM.png)
+![https://github.com/stoqs/stoqs/blob/master/doc/papers/AUV2014/stoqs_arch_simple.png](https://github.com/stoqs/stoqs/blob/master/doc/papers/AUV2014/stoqs_arch_simple.png)
