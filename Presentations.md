@@ -69,7 +69,7 @@ Posted video targeted to the general public - 14 January 2015
 
   * https://www.youtube.com/watch?v=E8wO3qMevV8
 
-Peer-reviewed paper published by the IEEE
+Peer-reviewed paper published by the IEEE (full text available on https://www.researchgate.net):
 
 >McCann, Mike; Schramm, Rich; Cline, Danelle; Michisaki, Reiko; Harvey, Julio; Ryan, John, 
 >"Using STOQS (The spatial temporal oceanographic query system) to manage, visualize, and 
@@ -77,5 +77,3 @@ Peer-reviewed paper published by the IEEE
 >vol., no., pp.1,10, 6-9 Oct. 2014 doi: 10.1109/AUV.2014.7054414
 >keywords: {Data visualization;Databases;Geospatial analysis;Sea measurements;Standards;Three-dimensional displays}, 
 >URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7054414&isnumber=7054397
-
-    Available on Research Gate: 
