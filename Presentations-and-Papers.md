@@ -21,7 +21,7 @@ Presented at [EOF 2012](http://www.eof2012.com) in Madrid Spain 14-14 November 2
 Presented at the American Geophysical Union Fall meeting in San Francisco, CA 5-6 December 2012
 
   * [STOQSTOOLBOX](https://github.com/stoqs/stoqs/blob/master/doc/posters/AGU_2012_stoqstoolbox.pdf) Note: stoqstoolbox is now deprecated.
-  * [STOQS](http://fallmeeting.agu.org/2012/eposters/eposter/in43b-1516/) (from AGU's ePosters - includes short video)
+  * [STOQS](http://fallmeeting.agu.org/2012/eposters/eposter/in43b-1516/) (from AGU's ePosters, included short video, but is now 404)
 
 ## 2013 ##
 
