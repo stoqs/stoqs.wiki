@@ -77,3 +77,8 @@ Peer-reviewed paper published by the IEEE (full text available on https://www.re
 >vol., no., pp.1,10, 6-9 Oct. 2014 doi: 10.1109/AUV.2014.7054414
 >keywords: {Data visualization;Databases;Geospatial analysis;Sea measurements;Standards;Three-dimensional displays}, 
 >URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7054414&isnumber=7054397
+
+X3D Geospatial and its use in STOQS - Presented at Web3D 2015 Conference in Heraklion, Crete, Greece on 19 June 2015
+
+  * https://www.youtube.com/watch?v=Gkq3j3RskwY&feature=youtu.be&t=11514
+ 
