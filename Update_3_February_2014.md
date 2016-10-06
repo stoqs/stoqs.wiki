@@ -17,5 +17,5 @@ If the data have any quick look graphics that were registered when the data were
 
 Below is a screen shot from the http://odss.mbari.org/canon/stoqs_september2013_o/query/ campaign where the Measured Parameter "chl" from two moorings has been selected for display as a time series plot. The original source links to the data are shown in the expanded Metadata section.
 
-[Full resolution image](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2014-02-03_at_11.48.43_AM.png)
-![https://stoqs.googlecode.com/hg/doc/Screen_Shot_2014-02-03_at_11.48.43_AM.png](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2014-02-03_at_11.48.43_AM.png)
+[Full resolution image](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2014-02-03_at_11.48.43_AM.png)
+![https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2014-02-03_at_11.48.43_AM.png](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2014-02-03_at_11.48.43_AM.png)
