@@ -17,5 +17,5 @@
 
 This screen shot shows Nitrate from Tethys plotted for sea\_water\_temperature values between 11.96  14.69 degrees Celsius:
 
-[Full resolution image](http://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-02-06_at_10.57.12_PM.png)
-![http://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-02-06_at_10.57.12_PM.png](http://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-02-06_at_10.57.12_PM.png)
+[Full resolution image](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-02-06_at_10.57.12_PM.png)
+![https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-02-06_at_10.57.12_PM.png](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-02-06_at_10.57.12_PM.png)
