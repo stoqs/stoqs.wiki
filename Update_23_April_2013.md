@@ -11,17 +11,17 @@ The STOQS user interface has been updated with the capability to create correlat
 
 Here is a screen shot of a 2D correlation plot (the Spatial and Temporal sections have been collapsed to maximize use of browser window space). Note that if Parameters with standard\_names of sea\_water\_salinity and sea\_water\_temperature are selected for X and Y, then contours of sigma-t are also plotted:
 
-[Full resolution image](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.54.31_PM.png)
-![https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.54.31_PM.png](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.54.31_PM.png)
+[Full resolution image](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.54.31_PM.png)
+![https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.54.31_PM.png](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.54.31_PM.png)
 
 If a Z column is selected an interactive 3D plot will appear in the Parameter-Parameter -> 3D tab. Here is an example screen shot:
 
-[Full resolution image](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.47.43_PM.png)
-![https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.47.43_PM.png](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.47.43_PM.png)
+[Full resolution image](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.47.43_PM.png)
+![https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.47.43_PM.png](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.47.43_PM.png)
 
 # Geospatial 3D Visualization #
 
 Measured Parameter trajectory data may be visualized on the Temporal -> Depth plot as time series sections by selecting a Parameter name and checking the boxes under the plot. The data may also be plotted as "sensor tracks" in Spatial -> Map. The data may also be visualized in Geospatial 3D by checking the box in the Spatial -> 3D tab. This uses the experimental Geospatial component of the X3DOM library. It's implementation in STOQS is also experimental. Comments are welcomed. Here is a screen shot of some data in San Pedro Basin from the March 2013 campaign:
 
-[Full resolution image](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.57.37_PM.png)
-![https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.57.37_PM.png](https://stoqs.googlecode.com/hg/doc/Screen_Shot_2013-04-22_at_04.57.37_PM.png)
+[Full resolution image](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.57.37_PM.png)
+![https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.57.37_PM.png](https://raw.githubusercontent.com/stoqs/stoqs/master/doc/Screenshots/Screen_Shot_2013-04-22_at_04.57.37_PM.png)
