@@ -36,7 +36,7 @@ Here's a short video showing how to use the User Interface:
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=Vq_9sCGCt0s' target='_blank'><img src='http://img.youtube.com/vi/Vq_9sCGCt0s/0.jpg' width='425' height=344 /></a>
 
 ## Example Web Site ##
-See http://www.stoqs.org for public STOQS data servers, MBARI hosts one that provides access to data from several campaigns, see http. Click on "Campaign list" to explore some large data collections, please also exoplore the Wiki postings on this site.
+See http://www.stoqs.org for public STOQS data servers, [MBARI hosts one](http://stoqs.mbari.org:8000/) that provides access to data from several campaigns, see http. Click on a Campaign name to explore some large data collections, please also exoplore the Wiki postings on this site.
 
 ## Installation ##
 STOQS is 100% open source software. If you wish to investigate using it for your data start by installing your own development server as instructed in [README.md](https://github.com/stoqs/stoqs/blob/master/README.md) file.
