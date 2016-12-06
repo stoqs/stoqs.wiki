@@ -3,8 +3,6 @@ STOQS (Spatial Temporal Oceanographic Query System) is a geospatial database sof
 
 Here's a short video giving the context in which STOQS is used:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/E8wO3qMevV8" frameborder="0" allowfullscreen></iframe>
-
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=E8wO3qMevV8' target='_blank'><img src='http://img.youtube.com/vi/E8wO3qMevV8/0.jpg' width='425' height=344 /></a>
 
 
@@ -38,10 +36,10 @@ Here's a short video showing how to use the User Interface:
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=Vq_9sCGCt0s' target='_blank'><img src='http://img.youtube.com/vi/Vq_9sCGCt0s/0.jpg' width='425' height=344 /></a>
 
 ## Example Web Site ##
-The MBARI Oceanographic Decision Support System hosts http://odss.mbari.org/canon/default/query/ to provide access to upper water column _in situ_ measurement data collected as part of the Controlled, Agile and Novel Observing Network (CANON) inititative. Click on "Campaign list" to explore some large data collections, please also exoplore the Wiki postings on this site.
+See http://www.stoqs.org for public STOQS data servers, MBARI hosts one that provides access to data from several campaigns, see http. Click on "Campaign list" to explore some large data collections, please also exoplore the Wiki postings on this site.
 
 ## Installation ##
-STOQS is 100% open source software. If you wish to investigate using it for your data start by following the instructions in the [README](http://code.google.com/p/stoqs/source/browse/README) file.
+STOQS is 100% open source software. If you wish to investigate using it for your data start by installing your own development server as instructed in [README.md](https://github.com/stoqs/stoqs/blob/master/README.md) file.
 
 ## Acknowledgments ##
 Development of the STOQS software is supported at MBARI with funding from the David and Lucile Packard Foundation
