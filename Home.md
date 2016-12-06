@@ -3,7 +3,7 @@ STOQS (Spatial Temporal Oceanographic Query System) is a geospatial database sof
 
 Here's a short video giving the context in which STOQS is used:
 
-https://youtu.be/E8wO3qMevV8
+<iframe width="560" height="315" src="https://www.youtube.com/embed/E8wO3qMevV8" frameborder="0" allowfullscreen></iframe>
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=E8wO3qMevV8' target='_blank'><img src='http://img.youtube.com/vi/E8wO3qMevV8/0.jpg' width='425' height=344 /></a>
 
