@@ -4,7 +4,7 @@ The STOQS user interface has been updated with the capability to create correlat
 
   1. Expand the Measured Parameters section and check 'Show Parameter-Parameter'
   1. Select a Parameter or Platform button to enable candidate parameters for comparison
-  1. Select Parameters for Parameter-Parameter correlation via the radio buttons in the X, Y, Z, and Color columns
+  1. Select Parameters for Parameter-Parameter correlation via the radio buttons in the X, Y, Z, and C (Color) columns
   1. Once X and Y columns are selected the Parameter-Parameter -> 2D tab will expand with a correlation plot and its linear regression parameters
   1. The points may be colored by a third Parameter by making a selection in the Color column
   1. Sampled Parameters (results of laboratory analyses) may also be correlated against Measured Parameters
