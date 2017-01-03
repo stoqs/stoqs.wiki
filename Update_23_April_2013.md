@@ -8,6 +8,7 @@ The STOQS user interface has been updated with the capability to create correlat
   1. Once X and Y columns are selected the Parameter-Parameter -> 2D tab will expand with a correlation plot and its linear regression parameters
   1. The points may be colored by a third Parameter by making a selection in the Color column
   1. Sampled Parameters (results of laboratory analyses) may also be correlated against Measured Parameters
+  1. Select a Parameter for the Z axis and the Parameter-Parameter -> 3D tab will display the correlations in interactive 3D
 
 Here is a screen shot of a 2D correlation plot (the Spatial and Temporal sections have been collapsed to maximize use of browser window space). Note that if Parameters with standard\_names of sea\_water\_salinity and sea\_water\_temperature are selected for X and Y, then contours of sigma-t are also plotted:
 
