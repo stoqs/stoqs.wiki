@@ -2,7 +2,7 @@
 
 The STOQS user interface has been updated with the capability to create correlation plots amongst co-located measurements. Here are brief instructions for using the new feature:
 
-  1. Expand the Measured Parameters section by clicking on the text and check 'Show Parameter-Parameter'
+  1. Expand the Measured Parameters section and check 'Show Parameter-Parameter'
   1. Select a Parameter or Platform button to enable candidate parameters for comparison
   1. Select Parameters for Parameter-Parameter correlation via the radio buttons in the X, Y, Z, and Color columns
   1. Once X and Y columns are selected the Parameter-Parameter -> 2D tab will expand with a correlation plot and its linear regression parameters
